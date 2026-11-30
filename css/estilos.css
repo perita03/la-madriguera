@@ -1,5 +1,4 @@
 
-
 /* ===== General ===== */
 *
 {
@@ -40,7 +39,7 @@
 }
 
 body {
-    margin: 0px;
+    margin: 0;
     background-color: var(--color-fondo);
     color: var(--color-texto);
     font-family:'Times New Roman', Times, serif;
@@ -52,16 +51,15 @@ h1,h2,h3 {
 
 section {
     background-color: var(--color-tarjeta);
-    border: 5px solid transparent;
-    padding: 20px;
-    border-radius: 10px;
-    margin: 10px;
+    padding: 1.5625rem;
+    border-radius: 0.625rem;
+    margin: 0.625rem;
 }
 
 /* ===== Cabecera ===== */
 
 header img {
-    max-width: 120px;
+    max-width: 7.5rem;
 }
 
 .marca {
@@ -69,11 +67,11 @@ header img {
     justify-content: flex-end;
     flex-direction: row-reverse;
     align-items: flex-end;
-    gap: 2px;
+    gap: 0.125rem;
 }
 
 header p {
-    margin:20px;
+    margin:1.25rem;
 }
 /* ===== Dibulingo ===== */
 
@@ -115,18 +113,16 @@ header p {
 .leyenda {
     display:flex;
     flex-wrap:wrap;
-    background-color: transparent;
-    border: 5px solid transparent;
-    padding: 10px;
-    margin: 0px;
-    gap: 10px;
+    padding: 1.25rem;
+    margin: 0;
+    gap: 0.625rem;
     align-items: center;
 }
 
 .sub-leyenda {
     display:flex;
     align-items:center;
-    gap:5px;
+    gap:0.3125rem;
 }
 
 .leyenda-bajo, .leyenda-medio-bajo, .leyenda-medio, .leyenda-medio-alto, .leyenda-alto   {
@@ -139,17 +135,16 @@ header p {
 .tienda {
     list-style: none;
     display:grid;
-    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
-    gap: 25px;
+    grid-template-columns: repeat(auto-fill, minmax(12.5rem, 1fr));
+    gap: 1.5625rem;
     color: var(--color-texto-secundario);
 }
 
 footer ul, .tienda li {
     list-style: none;
     background-color: var(--color-tarjeta-secundaria);
-    padding: 30px;
-    border-radius: 10px;
-    border:5px solid transparent;
+    padding: 1.875rem;
+    border-radius: 0.625rem;
     display:flex;
     justify-content: space-around;
 }
@@ -165,18 +160,18 @@ footer ul, .tienda li {
 /* ===== Footer ===== */
 
 footer ul {
-    margin: 20px;
-    gap: 25px;
+    margin: 1.25rem;
+    gap: 1.5625rem;
 }
 
 
 
 /* ===== Ajustes de Pantalla ===== */
 
-@media (min-width:570px) {
+@media (min-width:35.625rem) {
     .dibu-tienda{
         display:flex;
-        gap: 5px;
+        gap: 0.3125rem;
     }
     .dibu-tienda section{
         flex-grow: 1;
